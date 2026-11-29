@@ -1,42 +1,50 @@
 {
-  "date": "2026-11-27",
-  "updatedAt": "2026-11-28T02:24:26Z",
+  "date": "2026-11-28",
+  "updatedAt": "2026-11-29T02:24:15Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 1,
+      "runs": 2,
       "issues": 0,
-      "toMe": 2,
-      "in": 59,
+      "toMe": 3,
+      "in": 48,
       "done": 0
     },
     "career": {
-      "status": "warn",
-      "runs": 3,
-      "issues": 2,
-      "toMe": 5,
-      "in": 28,
-      "done": 1,
-      "screened": 25
+      "status": "ok",
+      "runs": 0,
+      "issues": 0,
+      "toMe": 0,
+      "in": 0,
+      "done": 0,
+      "screened": 0
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 17,
+      "in": 6,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "o-oooooooowooo",
+      "hist": "-oooooooowoooo",
       "tasks": [
         [
           "—",
           [
-            "Daily sweep: 59 conversations",
-            "日巡检分拣：59 个会话"
+            "Instant sweep: 47 conversations",
+            "立即分拣：47 个会话"
+          ],
+          "ok"
+        ],
+        [
+          "07:31",
+          [
+            "Instant sweep: 1 conversation",
+            "立即分拣：1 个会话"
           ],
           "ok"
         ]
@@ -44,49 +52,9 @@
       "issues": []
     },
     "career": {
-      "hist": "-wwwwww-wwwwww",
-      "tasks": [
-        [
-          "—",
-          [
-            "Daily job scout (5 tracks): 25 postings screened",
-            "每日搜岗（5 个方向）：筛查 25 个岗位"
-          ],
-          "warn"
-        ],
-        [
-          "—",
-          [
-            "Master patrol",
-            "总控巡检"
-          ],
-          "warn"
-        ],
-        [
-          "—",
-          [
-            "Event sign-up receipt check",
-            "活动报名回执"
-          ],
-          "ok"
-        ]
-      ],
-      "issues": [
-        [
-          "warn",
-          [
-            "Job scout coverage gap: 1 source not checked, 2 need a browser",
-            "搜岗覆盖不足：1 个来源未查、2 个需浏览器"
-          ]
-        ],
-        [
-          "warn",
-          [
-            "Master patrol: 1 job analysis sent back for rework, 6 issues logged",
-            "总控巡检：1 份岗位分析被退回返工，共记录 6 项问题"
-          ]
-        ]
-      ]
+      "hist": "wwwwww-wwwwww-",
+      "tasks": [],
+      "issues": []
     },
     "privacy": {
       "hist": "oooooooooooooo",
@@ -94,16 +62,8 @@
         [
           "07:18",
           [
-            "Daily update: 17 sources checked, 2 added",
-            "每日更新：检查 17 个来源，新增 2 条"
-          ],
-          "ok"
-        ],
-        [
-          "07:18",
-          [
-            "Independent QA: 0 rejected",
-            "独立质检：退回 0 条"
+            "Daily update: 6 sources checked, 0 added",
+            "每日更新：检查 6 个来源，新增 0 条"
           ],
           "ok"
         ]
