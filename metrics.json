@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-12-01T02:24:51Z",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-02T02:24:31Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 0,
+      "toMe": 4,
       "done": 0,
-      "in": 81
+      "in": 38
     },
     "career": {
       "status": "warn",
       "runs": 3,
       "issues": 2,
-      "toMe": 9,
-      "done": 5,
-      "screened": 51,
-      "in": 55
+      "toMe": 2,
+      "done": 0,
+      "screened": 15,
+      "in": 16
     },
     "privacy": {
       "status": "ok",
@@ -25,18 +25,18 @@
       "issues": 0,
       "toMe": 0,
       "done": 0,
-      "in": 14
+      "in": 4
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooooooowoooo-o",
+      "hist": "oooooowoooo-oo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 81 conversations",
-            "日巡检分拣：81 个会话"
+            "Daily patrol triage: 38 conversations",
+            "日巡检分拣：38 个会话"
           ],
           "ok"
         ]
@@ -44,13 +44,13 @@
       "issues": []
     },
     "career": {
-      "hist": "wwww-wwwwww-ww",
+      "hist": "www-wwwwww-www",
       "tasks": [
         [
           "—",
           [
-            "Daily job search (5 tracks): 51 postings screened",
-            "每日搜岗（5 个方向）：筛查 51 个岗位"
+            "Daily job search (5 tracks): 15 postings screened",
+            "每日搜岗（5 个方向）：筛查 15 个岗位"
           ],
           "warn"
         ],
@@ -75,8 +75,8 @@
         [
           "warn",
           [
-            "Job search coverage short: receipt failed review a third time",
-            "搜岗覆盖不足：覆盖回执第 3 次未通过审查"
+            "Job search coverage short: receipt failed review repeatedly",
+            "搜岗覆盖不足：覆盖回执连续未通过审查"
           ]
         ],
         [
@@ -92,18 +92,10 @@
       "hist": "oooooooooooooo",
       "tasks": [
         [
-          "07:18",
+          "07:17",
           [
-            "Daily update: 14 sources checked, 0 added",
-            "每日更新：检查 14 个来源，新增 0 条"
-          ],
-          "ok"
-        ],
-        [
-          "07:18",
-          [
-            "Independent QA: 0 rejected",
-            "独立质检：退回 0 条"
+            "Daily update: 4 sources checked, 0 added",
+            "每日更新：检查 4 个来源，新增 0 条"
           ],
           "ok"
         ]
