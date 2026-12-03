@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-02T02:24:31Z",
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-03T02:25:00Z",
   "stations": {
     "inbox": {
       "status": "ok",
@@ -8,16 +8,16 @@
       "issues": 0,
       "toMe": 4,
       "done": 0,
-      "in": 38
+      "in": 47
     },
     "career": {
       "status": "warn",
       "runs": 3,
       "issues": 2,
-      "toMe": 2,
+      "toMe": 3,
       "done": 0,
-      "screened": 15,
-      "in": 16
+      "screened": 19,
+      "in": 20
     },
     "privacy": {
       "status": "ok",
@@ -25,18 +25,18 @@
       "issues": 0,
       "toMe": 0,
       "done": 0,
-      "in": 4
+      "in": 14
     }
   },
   "run": {
     "inbox": {
-      "hist": "oooooowoooo-oo",
+      "hist": "ooooowoooo-ooo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 38 conversations",
-            "日巡检分拣：38 个会话"
+            "Daily patrol triage: 47 conversations",
+            "日巡检分拣：47 个会话"
           ],
           "ok"
         ]
@@ -44,18 +44,18 @@
       "issues": []
     },
     "career": {
-      "hist": "www-wwwwww-www",
+      "hist": "ww-wwwwww-wwww",
       "tasks": [
         [
-          "—",
+          "06:42",
           [
-            "Daily job search (5 tracks): 15 postings screened",
-            "每日搜岗（5 个方向）：筛查 15 个岗位"
+            "Daily job search (5 tracks): 19 postings screened",
+            "每日搜岗（5 个方向）：筛查 19 个岗位"
           ],
           "warn"
         ],
         [
-          "12:48",
+          "12:47",
           [
             "Master control patrol",
             "总控巡检"
@@ -75,8 +75,8 @@
         [
           "warn",
           [
-            "Job search coverage short: receipt failed review repeatedly",
-            "搜岗覆盖不足：覆盖回执连续未通过审查"
+            "Job search partly done: 1 source failed, 1 rate-limited",
+            "搜岗部分完成：1 个来源失败、1 个限流"
           ]
         ],
         [
@@ -94,8 +94,16 @@
         [
           "07:17",
           [
-            "Daily update: 4 sources checked, 0 added",
-            "每日更新：检查 4 个来源，新增 0 条"
+            "Daily update: 14 sources checked, 2 added",
+            "每日更新：检查 14 个来源，新增 2 条"
+          ],
+          "ok"
+        ],
+        [
+          "—",
+          [
+            "Independent QA: 0 rejected",
+            "独立质检：退回 0 条"
           ],
           "ok"
         ]
