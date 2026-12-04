@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
-  "updatedAt": "2026-12-03T02:25:00Z",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-04T02:24:53Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 4,
+      "toMe": 2,
       "done": 0,
-      "in": 47
+      "in": 61
     },
     "career": {
       "status": "warn",
       "runs": 3,
       "issues": 2,
-      "toMe": 3,
+      "toMe": 12,
       "done": 0,
-      "screened": 19,
-      "in": 20
+      "screened": 35,
+      "in": 41
     },
     "privacy": {
       "status": "ok",
@@ -25,18 +25,18 @@
       "issues": 0,
       "toMe": 0,
       "done": 0,
-      "in": 14
+      "in": 15
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooooowoooo-ooo",
+      "hist": "oooowoooo-oooo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 47 conversations",
-            "日巡检分拣：47 个会话"
+            "Daily patrol triage: 54 conversations",
+            "日巡检分拣：54 个会话"
           ],
           "ok"
         ]
@@ -44,13 +44,13 @@
       "issues": []
     },
     "career": {
-      "hist": "ww-wwwwww-wwww",
+      "hist": "w-wwwwww-wwwww",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (5 tracks): 19 postings screened",
-            "每日搜岗（5 个方向）：筛查 19 个岗位"
+            "Daily job search (5 tracks): 35 postings screened",
+            "每日搜岗（5 个方向）：筛查 35 个岗位"
           ],
           "warn"
         ],
@@ -75,8 +75,8 @@
         [
           "warn",
           [
-            "Job search partly done: 1 source failed, 1 rate-limited",
-            "搜岗部分完成：1 个来源失败、1 个限流"
+            "Job search partly done: 4 sources failed, 12 need a browser",
+            "搜岗部分完成：4 个来源失败、12 个需浏览器"
           ]
         ],
         [
@@ -92,10 +92,10 @@
       "hist": "oooooooooooooo",
       "tasks": [
         [
-          "07:17",
+          "07:18",
           [
-            "Daily update: 14 sources checked, 2 added",
-            "每日更新：检查 14 个来源，新增 2 条"
+            "Daily update: 15 sources checked, 1 added",
+            "每日更新：检查 15 个来源，新增 1 条"
           ],
           "ok"
         ],
