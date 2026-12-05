@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-04T02:24:53Z",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-05T02:24:49Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 2,
-      "done": 0,
-      "in": 61
+      "toMe": 3,
+      "in": 44,
+      "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
       "issues": 2,
-      "toMe": 12,
+      "toMe": 4,
+      "in": 42,
       "done": 0,
-      "screened": 35,
-      "in": 41
+      "screened": 39
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "done": 0,
-      "in": 15
+      "in": 10,
+      "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "oooowoooo-oooo",
+      "hist": "ooowoooo-ooooo",
       "tasks": [
         [
-          "—",
+          "13:25",
           [
-            "Daily patrol triage: 54 conversations",
-            "日巡检分拣：54 个会话"
+            "Daily patrol triage: 44 conversations",
+            "日巡检分拣：44 个会话"
           ],
           "ok"
         ]
@@ -44,18 +44,18 @@
       "issues": []
     },
     "career": {
-      "hist": "w-wwwwww-wwwww",
+      "hist": "-wwwwww-wwwwww",
       "tasks": [
         [
-          "06:42",
+          "06:43",
           [
-            "Daily job search (5 tracks): 35 postings screened",
-            "每日搜岗（5 个方向）：筛查 35 个岗位"
+            "Daily job search (5 tracks): 39 postings screened",
+            "每日搜岗（5 个方向）：筛查 39 个岗位"
           ],
           "warn"
         ],
         [
-          "12:47",
+          "13:30",
           [
             "Master control patrol",
             "总控巡检"
@@ -75,8 +75,8 @@
         [
           "warn",
           [
-            "Job search partly done: 4 sources failed, 12 need a browser",
-            "搜岗部分完成：4 个来源失败、12 个需浏览器"
+            "Job search partly done: 1 source failed, coverage receipt failed QA 3 rounds",
+            "搜岗部分完成：1 个来源失败，覆盖回执 3 轮质检未通过"
           ]
         ],
         [
@@ -92,10 +92,10 @@
       "hist": "oooooooooooooo",
       "tasks": [
         [
-          "07:18",
+          "07:17",
           [
-            "Daily update: 15 sources checked, 1 added",
-            "每日更新：检查 15 个来源，新增 1 条"
+            "Daily update: 10 sources checked, 1 added",
+            "每日更新：检查 10 个来源，新增 1 条"
           ],
           "ok"
         ],
