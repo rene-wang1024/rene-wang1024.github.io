@@ -1,89 +1,57 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-05T02:24:49Z",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-06T02:24:19Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 1,
+      "runs": 0,
       "issues": 0,
-      "toMe": 3,
-      "in": 44,
+      "toMe": 0,
+      "in": 0,
       "done": 0
     },
     "career": {
-      "status": "warn",
-      "runs": 3,
+      "status": "bad",
+      "runs": 2,
       "issues": 2,
-      "toMe": 4,
-      "in": 42,
+      "toMe": 0,
+      "in": 0,
       "done": 0,
-      "screened": 39
+      "screened": 0
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 10,
+      "in": 15,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooowoooo-ooooo",
-      "tasks": [
-        [
-          "13:25",
-          [
-            "Daily patrol triage: 44 conversations",
-            "日巡检分拣：44 个会话"
-          ],
-          "ok"
-        ]
-      ],
+      "hist": "oowoooo-ooooo-",
+      "tasks": [],
       "issues": []
     },
     "career": {
-      "hist": "-wwwwww-wwwwww",
+      "hist": "wwwwww-wwwwwwb",
       "tasks": [
         [
-          "06:43",
+          "10:28",
           [
-            "Daily job search (5 tracks): 39 postings screened",
-            "每日搜岗（5 个方向）：筛查 39 个岗位"
+            "Event registration (2 attempts)",
+            "活动报名（2 次尝试）"
           ],
-          "warn"
-        ],
-        [
-          "13:30",
-          [
-            "Master control patrol",
-            "总控巡检"
-          ],
-          "warn"
-        ],
-        [
-          "—",
-          [
-            "Event registration receipt check",
-            "活动报名回执"
-          ],
-          "ok"
+          "bad"
         ]
       ],
       "issues": [
         [
-          "warn",
+          "bad",
           [
-            "Job search partly done: 1 source failed, coverage receipt failed QA 3 rounds",
-            "搜岗部分完成：1 个来源失败，覆盖回执 3 轮质检未通过"
-          ]
-        ],
-        [
-          "warn",
-          [
-            "Master control patrol finished partially",
-            "总控巡检部分完成"
+            "Event registration did not start: 2 triggers failed to fire",
+            "活动报名没有启动：2 次触发失败"
           ]
         ]
       ]
@@ -94,8 +62,8 @@
         [
           "07:17",
           [
-            "Daily update: 10 sources checked, 1 added",
-            "每日更新：检查 10 个来源，新增 1 条"
+            "Daily update: 15 sources checked, 2 added",
+            "每日更新：检查 15 个来源，新增 2 条"
           ],
           "ok"
         ],
