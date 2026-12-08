@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-07T02:24:50Z",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-08T02:24:02Z",
   "stations": {
     "inbox": {
-      "status": "bad",
-      "runs": 1,
+      "status": "warn",
+      "runs": 2,
       "issues": 1,
-      "toMe": 0,
-      "in": 0,
+      "toMe": 4,
+      "in": 29,
       "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
-      "issues": 1,
-      "toMe": 21,
-      "in": 47,
-      "done": 6,
-      "screened": 44
+      "issues": 2,
+      "toMe": 4,
+      "in": 38,
+      "done": 1,
+      "screened": 38
     },
     "privacy": {
       "status": "ok",
@@ -30,61 +30,76 @@
   },
   "run": {
     "inbox": {
-      "hist": "owoooo-ooooobb",
+      "hist": "woooo-ooooobbw",
       "tasks": [
         [
-          "09:35",
+          "06:24",
           [
             "Triage on demand: did not start",
             "立即分拣：没有启动"
           ],
           "bad"
-        ]
-      ],
-      "issues": [
-        [
-          "bad",
-          [
-            "Inbox triage did not start: trigger failed to fire",
-            "收件箱分拣没有启动：触发失败"
-          ]
-        ]
-      ]
-    },
-    "career": {
-      "hist": "wwwww-wwwwwwbw",
-      "tasks": [
+        ],
         [
           "—",
           [
-            "Official-site verification: 44 postings screened",
-            "官网核实：筛查 44 个岗位"
+            "Daily patrol triage: 29 conversations",
+            "日巡检分拣：29 个会话"
           ],
           "ok"
-        ],
-        [
-          "13:43",
-          [
-            "Weekly recall check",
-            "每周查漏"
-          ],
-          "ok"
-        ],
-        [
-          "18:41",
-          [
-            "Weekly review",
-            "总控周复盘"
-          ],
-          "warn"
         ]
       ],
       "issues": [
         [
           "warn",
           [
-            "Weekly review finished partially",
-            "总控周复盘部分完成"
+            "One triage run did not start (trigger failed); daily triage ran normally",
+            "一次分拣没有启动（触发失败），日巡检分拣正常"
+          ]
+        ]
+      ]
+    },
+    "career": {
+      "hist": "wwww-wwwwwwbww",
+      "tasks": [
+        [
+          "06:42",
+          [
+            "Daily job search (5 tracks): 38 postings screened",
+            "每日搜岗（5 个方向）：筛查 38 个岗位"
+          ],
+          "warn"
+        ],
+        [
+          "19:51",
+          [
+            "Master control patrol",
+            "总控巡检"
+          ],
+          "warn"
+        ],
+        [
+          "—",
+          [
+            "Event registration receipt check",
+            "活动报名回执"
+          ],
+          "ok"
+        ]
+      ],
+      "issues": [
+        [
+          "warn",
+          [
+            "Job search partly done: 8 sources failed, 12 need a browser",
+            "搜岗部分完成：8 个来源失败、12 个需浏览器"
+          ]
+        ],
+        [
+          "warn",
+          [
+            "Master control patrol finished partially",
+            "总控巡检部分完成"
           ]
         ]
       ]
@@ -93,7 +108,7 @@
       "hist": "oooooooooooooo",
       "tasks": [
         [
-          "07:17",
+          "19:50",
           [
             "Daily update: 5 sources checked, 0 added",
             "每日更新：检查 5 个来源，新增 0 条"
