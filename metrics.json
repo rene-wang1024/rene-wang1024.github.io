@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-10T02:24:09Z",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-11T02:24:11Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 4,
-      "in": 46,
+      "toMe": 1,
+      "in": 52,
       "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
       "issues": 2,
-      "toMe": 1,
-      "in": 54,
+      "toMe": 0,
+      "in": 60,
       "done": 0,
-      "screened": 53
+      "screened": 60
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 5,
+      "in": 9,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooo-ooooobbwoo",
+      "hist": "oo-ooooobbwooo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 46 conversations",
-            "日巡检分拣：46 个会话"
+            "Daily patrol triage: 52 conversations",
+            "日巡检分拣：52 个会话"
           ],
           "ok"
         ]
@@ -44,13 +44,13 @@
       "issues": []
     },
     "career": {
-      "hist": "ww-wwwwwwbwwww",
+      "hist": "w-wwwwwwbwwwww",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (5 tracks): 53 postings screened",
-            "每日搜岗（5 个方向）：筛查 53 个岗位"
+            "Daily job search (5 tracks): 60 postings screened",
+            "每日搜岗（5 个方向）：筛查 60 个岗位"
           ],
           "warn"
         ],
@@ -75,8 +75,8 @@
         [
           "warn",
           [
-            "Job search partly done: 3 sources failed, coverage receipt failed QA 3 rounds",
-            "搜岗部分完成：3 个来源失败，覆盖回执 3 轮质检未通过"
+            "Job search partly done: 7 sources failed, 7 need a browser",
+            "搜岗部分完成：7 个来源失败、7 个需浏览器"
           ]
         ],
         [
@@ -94,8 +94,16 @@
         [
           "19:50",
           [
-            "Daily update: 5 sources checked, 0 added",
-            "每日更新：检查 5 个来源，新增 0 条"
+            "Daily update: 9 sources checked, 2 added",
+            "每日更新：检查 9 个来源，新增 2 条"
+          ],
+          "ok"
+        ],
+        [
+          "—",
+          [
+            "Independent QA: 0 rejected",
+            "独立质检：退回 0 条"
           ],
           "ok"
         ]
