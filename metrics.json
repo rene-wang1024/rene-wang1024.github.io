@@ -1,89 +1,57 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-11T02:24:11Z",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-12T02:24:29Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 1,
+      "runs": 0,
       "issues": 0,
-      "toMe": 1,
-      "in": 52,
+      "toMe": 0,
+      "in": 0,
       "done": 0
     },
     "career": {
       "status": "warn",
-      "runs": 3,
-      "issues": 2,
+      "runs": 1,
+      "issues": 1,
       "toMe": 0,
-      "in": 60,
+      "in": 71,
       "done": 0,
-      "screened": 60
+      "screened": 71
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 9,
+      "in": 6,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "oo-ooooobbwooo",
-      "tasks": [
-        [
-          "—",
-          [
-            "Daily patrol triage: 52 conversations",
-            "日巡检分拣：52 个会话"
-          ],
-          "ok"
-        ]
-      ],
+      "hist": "o-ooooobbwooo-",
+      "tasks": [],
       "issues": []
     },
     "career": {
-      "hist": "w-wwwwwwbwwwww",
+      "hist": "-wwwwwwbwwwwww",
       "tasks": [
         [
-          "06:42",
+          "06:41",
           [
-            "Daily job search (5 tracks): 60 postings screened",
-            "每日搜岗（5 个方向）：筛查 60 个岗位"
+            "Daily job search (5 tracks): 71 postings screened",
+            "每日搜岗（5 个方向）：筛查 71 个岗位"
           ],
           "warn"
-        ],
-        [
-          "19:52",
-          [
-            "Master control patrol",
-            "总控巡检"
-          ],
-          "warn"
-        ],
-        [
-          "—",
-          [
-            "Event registration receipt check",
-            "活动报名回执"
-          ],
-          "ok"
         ]
       ],
       "issues": [
         [
           "warn",
           [
-            "Job search partly done: 7 sources failed, 7 need a browser",
-            "搜岗部分完成：7 个来源失败、7 个需浏览器"
-          ]
-        ],
-        [
-          "warn",
-          [
-            "Master control patrol finished partially",
-            "总控巡检部分完成"
+            "Job search partly done: 3 sources failed, 1 rate-limited",
+            "搜岗部分完成：3 个来源失败、1 个限流"
           ]
         ]
       ]
@@ -94,8 +62,8 @@
         [
           "19:50",
           [
-            "Daily update: 9 sources checked, 2 added",
-            "每日更新：检查 9 个来源，新增 2 条"
+            "Daily update: 6 sources checked, 0 added",
+            "每日更新：检查 6 个来源，新增 0 条"
           ],
           "ok"
         ],
