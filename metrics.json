@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-16T02:24:03Z",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-17T02:23:58Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 4,
-      "in": 52,
+      "toMe": 3,
+      "in": 51,
       "done": 0
     },
     "career": {
@@ -15,28 +15,28 @@
       "runs": 3,
       "issues": 1,
       "toMe": 0,
-      "in": 93,
+      "in": 126,
       "done": 0,
-      "screened": 93
+      "screened": 126
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 5,
+      "in": 3,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooobbwooo--ooo",
+      "hist": "oobbwooo--oooo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 52 conversations",
-            "日巡检分拣：52 个会话"
+            "Daily patrol triage: 51 conversations",
+            "日巡检分拣：51 个会话"
           ],
           "ok"
         ]
@@ -44,13 +44,13 @@
       "issues": []
     },
     "career": {
-      "hist": "wwwbwwwwww-www",
+      "hist": "wwbwwwwww-wwww",
       "tasks": [
         [
-          "—",
+          "06:42",
           [
-            "Daily job search (5 tracks): 93 postings screened",
-            "每日搜岗（5 个方向）：筛查 93 个岗位"
+            "Daily job search (5 tracks): 126 postings screened",
+            "每日搜岗（5 个方向）：筛查 126 个岗位"
           ],
           "ok"
         ],
@@ -87,8 +87,8 @@
         [
           "19:50",
           [
-            "Daily update: 5 sources checked, 0 added",
-            "每日更新：检查 5 个来源，新增 0 条"
+            "Daily update: 3 sources checked, 0 added",
+            "每日更新：检查 3 个来源，新增 0 条"
           ],
           "ok"
         ],
