@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-17T02:23:58Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-18T02:24:07Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 3,
-      "in": 51,
+      "toMe": 1,
+      "in": 41,
       "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
-      "issues": 1,
+      "issues": 2,
       "toMe": 0,
-      "in": 126,
+      "in": 151,
       "done": 0,
-      "screened": 126
+      "screened": 151
     },
     "privacy": {
       "status": "ok",
@@ -30,13 +30,13 @@
   },
   "run": {
     "inbox": {
-      "hist": "oobbwooo--oooo",
+      "hist": "obbwooo--ooooo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 51 conversations",
-            "日巡检分拣：51 个会话"
+            "Daily patrol triage: 41 conversations",
+            "日巡检分拣：41 个会话"
           ],
           "ok"
         ]
@@ -44,18 +44,18 @@
       "issues": []
     },
     "career": {
-      "hist": "wwbwwwwww-wwww",
+      "hist": "wbwwwwww-wwwww",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (5 tracks): 126 postings screened",
-            "每日搜岗（5 个方向）：筛查 126 个岗位"
+            "Daily job search (5 tracks): 151 postings screened",
+            "每日搜岗（5 个方向）：筛查 151 个岗位"
           ],
-          "ok"
+          "warn"
         ],
         [
-          "19:52",
+          "19:51",
           [
             "Master control patrol",
             "总控巡检"
@@ -75,6 +75,13 @@
         [
           "warn",
           [
+            "Job search partly done: 1 source failed, 13 need a browser",
+            "搜岗部分完成：1 个来源失败、13 个需浏览器"
+          ]
+        ],
+        [
+          "warn",
+          [
             "Master control patrol finished partially",
             "总控巡检部分完成"
           ]
@@ -89,14 +96,6 @@
           [
             "Daily update: 3 sources checked, 0 added",
             "每日更新：检查 3 个来源，新增 0 条"
-          ],
-          "ok"
-        ],
-        [
-          "—",
-          [
-            "Independent QA: 0 rejected",
-            "独立质检：退回 0 条"
           ],
           "ok"
         ]
