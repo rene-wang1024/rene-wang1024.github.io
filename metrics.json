@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-18T02:24:07Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-19T02:24:12Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 1,
+      "runs": 0,
       "issues": 0,
-      "toMe": 1,
-      "in": 41,
+      "toMe": 0,
+      "in": 0,
       "done": 0
     },
     "career": {
-      "status": "warn",
-      "runs": 3,
-      "issues": 2,
-      "toMe": 0,
-      "in": 151,
-      "done": 0,
-      "screened": 151
+      "status": "ok",
+      "runs": 1,
+      "issues": 0,
+      "toMe": 3,
+      "in": 141,
+      "done": 1,
+      "screened": 141
     },
     "privacy": {
       "status": "ok",
@@ -30,63 +30,23 @@
   },
   "run": {
     "inbox": {
-      "hist": "obbwooo--ooooo",
+      "hist": "bbwooo--ooooo-",
+      "tasks": [],
+      "issues": []
+    },
+    "career": {
+      "hist": "bwwwwww-wwwwwo",
       "tasks": [
         [
           "—",
           [
-            "Daily patrol triage: 41 conversations",
-            "日巡检分拣：41 个会话"
+            "Daily job search (5 tracks): 141 postings screened",
+            "每日搜岗（5 个方向）：筛查 141 个岗位"
           ],
           "ok"
         ]
       ],
       "issues": []
-    },
-    "career": {
-      "hist": "wbwwwwww-wwwww",
-      "tasks": [
-        [
-          "06:42",
-          [
-            "Daily job search (5 tracks): 151 postings screened",
-            "每日搜岗（5 个方向）：筛查 151 个岗位"
-          ],
-          "warn"
-        ],
-        [
-          "19:51",
-          [
-            "Master control patrol",
-            "总控巡检"
-          ],
-          "warn"
-        ],
-        [
-          "—",
-          [
-            "Event registration receipt check",
-            "活动报名回执"
-          ],
-          "ok"
-        ]
-      ],
-      "issues": [
-        [
-          "warn",
-          [
-            "Job search partly done: 1 source failed, 13 need a browser",
-            "搜岗部分完成：1 个来源失败、13 个需浏览器"
-          ]
-        ],
-        [
-          "warn",
-          [
-            "Master control patrol finished partially",
-            "总控巡检部分完成"
-          ]
-        ]
-      ]
     },
     "privacy": {
       "hist": "oooooooooooooo",
