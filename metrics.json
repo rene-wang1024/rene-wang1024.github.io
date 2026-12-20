@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-19T02:24:12Z",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-20T02:24:09Z",
   "stations": {
     "inbox": {
       "status": "ok",
@@ -12,40 +12,31 @@
     },
     "career": {
       "status": "ok",
-      "runs": 1,
+      "runs": 0,
       "issues": 0,
-      "toMe": 3,
-      "in": 141,
-      "done": 1,
-      "screened": 141
+      "toMe": 0,
+      "in": 0,
+      "done": 0,
+      "screened": 0
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 3,
+      "in": 2,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "bbwooo--ooooo-",
+      "hist": "bwooo--ooooo--",
       "tasks": [],
       "issues": []
     },
     "career": {
-      "hist": "bwwwwww-wwwwwo",
-      "tasks": [
-        [
-          "—",
-          [
-            "Daily job search (5 tracks): 141 postings screened",
-            "每日搜岗（5 个方向）：筛查 141 个岗位"
-          ],
-          "ok"
-        ]
-      ],
+      "hist": "wwwwww-wwwwwo-",
+      "tasks": [],
       "issues": []
     },
     "privacy": {
@@ -54,8 +45,16 @@
         [
           "19:50",
           [
-            "Daily update: 3 sources checked, 0 added",
-            "每日更新：检查 3 个来源，新增 0 条"
+            "Daily update: 2 sources checked, 1 added",
+            "每日更新：检查 2 个来源，新增 1 条"
+          ],
+          "ok"
+        ],
+        [
+          "—",
+          [
+            "Independent QA: 0 rejected",
+            "独立质检：退回 0 条"
           ],
           "ok"
         ]
