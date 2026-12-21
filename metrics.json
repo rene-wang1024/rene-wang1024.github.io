@@ -1,65 +1,90 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-20T02:24:09Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-21T02:24:57Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 0,
+      "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 0,
+      "in": 1,
       "done": 0
     },
     "career": {
-      "status": "ok",
-      "runs": 0,
-      "issues": 0,
+      "status": "warn",
+      "runs": 2,
+      "issues": 1,
       "toMe": 0,
       "in": 0,
       "done": 0,
       "screened": 0
     },
     "privacy": {
-      "status": "ok",
-      "runs": 1,
-      "issues": 0,
+      "status": "bad",
+      "runs": 0,
+      "issues": 1,
       "toMe": 0,
-      "in": 2,
+      "in": 0,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "bwooo--ooooo--",
-      "tasks": [],
-      "issues": []
-    },
-    "career": {
-      "hist": "wwwwww-wwwwwo-",
-      "tasks": [],
-      "issues": []
-    },
-    "privacy": {
-      "hist": "oooooooooooooo",
+      "hist": "wooo--ooooo--o",
       "tasks": [
         [
-          "19:50",
+          "06:07",
           [
-            "Daily update: 2 sources checked, 1 added",
-            "每日更新：检查 2 个来源，新增 1 条"
-          ],
-          "ok"
-        ],
-        [
-          "—",
-          [
-            "Independent QA: 0 rejected",
-            "独立质检：退回 0 条"
+            "Inbox triage: 1 checked, 0 to desk",
+            "收件箱分拣：检查 1 封，进决策台 0 封"
           ],
           "ok"
         ]
       ],
       "issues": []
+    },
+    "career": {
+      "hist": "wwwww-wwwwwo-w",
+      "tasks": [
+        [
+          "18:42",
+          [
+            "Recall check: 2 checked, 0 missed",
+            "查漏：检查 2 个，漏检 0"
+          ],
+          "ok"
+        ],
+        [
+          "18:42",
+          [
+            "Weekly review",
+            "周复盘"
+          ],
+          "warn"
+        ]
+      ],
+      "issues": [
+        [
+          "warn",
+          [
+            "Weekly review partly completed; a few items are waiting",
+            "周复盘部分完成，有几项待处理"
+          ]
+        ]
+      ]
+    },
+    "privacy": {
+      "hist": "ooooooooooooob",
+      "tasks": [],
+      "issues": [
+        [
+          "bad",
+          [
+            "Daily update did not run today",
+            "每日更新今天未运行"
+          ]
+        ]
+      ]
     }
   }
 }
