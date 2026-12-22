@@ -1,64 +1,42 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-21T02:24:57Z",
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-22T02:24:02Z",
   "stations": {
     "inbox": {
-      "status": "ok",
+      "status": "warn",
       "runs": 1,
-      "issues": 0,
-      "toMe": 0,
-      "in": 1,
+      "issues": 1,
+      "toMe": 3,
+      "in": 19,
       "done": 0
     },
     "career": {
       "status": "warn",
-      "runs": 2,
-      "issues": 1,
-      "toMe": 0,
-      "in": 0,
-      "done": 0,
-      "screened": 0
+      "runs": 3,
+      "issues": 2,
+      "toMe": 1,
+      "in": 97,
+      "done": 1,
+      "screened": 97
     },
     "privacy": {
-      "status": "bad",
-      "runs": 0,
-      "issues": 1,
+      "status": "ok",
+      "runs": 1,
+      "issues": 0,
       "toMe": 0,
-      "in": 0,
+      "in": 3,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "wooo--ooooo--o",
+      "hist": "ooo--ooooo--ow",
       "tasks": [
         [
-          "06:07",
+          "12:47",
           [
-            "Inbox triage: 1 checked, 0 to desk",
-            "收件箱分拣：检查 1 封，进决策台 0 封"
-          ],
-          "ok"
-        ]
-      ],
-      "issues": []
-    },
-    "career": {
-      "hist": "wwwww-wwwwwo-w",
-      "tasks": [
-        [
-          "18:42",
-          [
-            "Recall check: 2 checked, 0 missed",
-            "查漏：检查 2 个，漏检 0"
-          ],
-          "ok"
-        ],
-        [
-          "18:42",
-          [
-            "Weekly review",
-            "周复盘"
+            "Daily patrol triage: 19 threads",
+            "日巡检分拣：19 个会话"
           ],
           "warn"
         ]
@@ -67,24 +45,70 @@
         [
           "warn",
           [
-            "Weekly review partly completed; a few items are waiting",
-            "周复盘部分完成，有几项待处理"
+            "Triage partly completed: one automatic update was blocked and awaits confirmation",
+            "分拣部分完成：一项自动更新被拦下，待确认"
+          ]
+        ]
+      ]
+    },
+    "career": {
+      "hist": "wwww-wwwwwo-ww",
+      "tasks": [
+        [
+          "—",
+          [
+            "Daily job search (5 tracks): 97 jobs screened",
+            "每日搜岗（5 个方向）：筛查 97 个岗位"
+          ],
+          "warn"
+        ],
+        [
+          "12:47",
+          [
+            "Ops check",
+            "总控巡检"
+          ],
+          "warn"
+        ],
+        [
+          "12:47",
+          [
+            "Event registration receipts",
+            "活动报名回执"
+          ],
+          "ok"
+        ]
+      ],
+      "issues": [
+        [
+          "warn",
+          [
+            "Search coverage partial: some sources need a browser, one rotation pending",
+            "搜岗覆盖不全：部分来源需浏览器，一项轮换检索待补"
+          ]
+        ],
+        [
+          "warn",
+          [
+            "Ops check partly completed; a few items are waiting",
+            "总控巡检部分完成，有几项待处理"
           ]
         ]
       ]
     },
     "privacy": {
-      "hist": "ooooooooooooob",
-      "tasks": [],
-      "issues": [
+      "hist": "oooooooooooobo",
+      "tasks": [
         [
-          "bad",
+          "07:19",
           [
-            "Daily update did not run today",
-            "每日更新今天未运行"
-          ]
+            "Daily update: 3 sources checked, 0 added",
+            "每日更新：检查 3 个来源，新增 0 条"
+          ],
+          "ok"
         ]
-      ]
+      ],
+      "issues": []
     }
   }
 }
