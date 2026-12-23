@@ -1,66 +1,58 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-22T02:24:02Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-23T02:24:09Z",
   "stations": {
     "inbox": {
-      "status": "warn",
+      "status": "ok",
       "runs": 1,
-      "issues": 1,
-      "toMe": 3,
-      "in": 19,
+      "issues": 0,
+      "toMe": 2,
+      "in": 57,
       "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
-      "issues": 2,
-      "toMe": 1,
-      "in": 97,
-      "done": 1,
-      "screened": 97
+      "issues": 1,
+      "toMe": 0,
+      "in": 145,
+      "done": 0,
+      "screened": 145
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 3,
+      "in": 5,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooo--ooooo--ow",
+      "hist": "oo--ooooo--owo",
       "tasks": [
         [
           "12:47",
           [
-            "Daily patrol triage: 19 threads",
-            "日巡检分拣：19 个会话"
+            "Daily patrol triage: 57 threads",
+            "日巡检分拣：57 个会话"
           ],
-          "warn"
+          "ok"
         ]
       ],
-      "issues": [
-        [
-          "warn",
-          [
-            "Triage partly completed: one automatic update was blocked and awaits confirmation",
-            "分拣部分完成：一项自动更新被拦下，待确认"
-          ]
-        ]
-      ]
+      "issues": []
     },
     "career": {
-      "hist": "wwww-wwwwwo-ww",
+      "hist": "www-wwwwwo-www",
       "tasks": [
         [
           "—",
           [
-            "Daily job search (5 tracks): 97 jobs screened",
-            "每日搜岗（5 个方向）：筛查 97 个岗位"
+            "Daily job search (5 tracks): 145 jobs screened",
+            "每日搜岗（5 个方向）：筛查 145 个岗位"
           ],
-          "warn"
+          "ok"
         ],
         [
           "12:47",
@@ -83,13 +75,6 @@
         [
           "warn",
           [
-            "Search coverage partial: some sources need a browser, one rotation pending",
-            "搜岗覆盖不全：部分来源需浏览器，一项轮换检索待补"
-          ]
-        ],
-        [
-          "warn",
-          [
             "Ops check partly completed; a few items are waiting",
             "总控巡检部分完成，有几项待处理"
           ]
@@ -97,13 +82,13 @@
       ]
     },
     "privacy": {
-      "hist": "oooooooooooobo",
+      "hist": "oooooooooooboo",
       "tasks": [
         [
           "07:19",
           [
-            "Daily update: 3 sources checked, 0 added",
-            "每日更新：检查 3 个来源，新增 0 条"
+            "Daily update: 5 sources checked, 0 added",
+            "每日更新：检查 5 个来源，新增 0 条"
           ],
           "ok"
         ]
