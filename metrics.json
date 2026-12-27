@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-26T02:24:20Z",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-27T02:24:00Z",
   "stations": {
     "inbox": {
       "status": "ok",
-      "runs": 1,
+      "runs": 0,
       "issues": 0,
-      "toMe": 2,
-      "in": 32,
-      "done": 1
+      "toMe": 0,
+      "in": 0,
+      "done": 0
     },
     "career": {
-      "status": "warn",
-      "runs": 7,
-      "issues": 1,
+      "status": "ok",
+      "runs": 0,
+      "issues": 0,
       "toMe": 0,
-      "in": 137,
+      "in": 0,
       "done": 0,
-      "screened": 137
+      "screened": 0
     },
     "privacy": {
       "status": "ok",
@@ -30,91 +30,17 @@
   },
   "run": {
     "inbox": {
-      "hist": "-ooooo--owoooo",
-      "tasks": [
-        [
-          "12:47",
-          [
-            "Daily patrol triage: 32 threads",
-            "日巡检分拣：32 个会话"
-          ],
-          "ok"
-        ]
-      ],
+      "hist": "ooooo--owoooo-",
+      "tasks": [],
       "issues": []
     },
     "career": {
-      "hist": "-wwwwwo-wwwoow",
-      "tasks": [
-        [
-          "06:42",
-          [
-            "Daily job search (3 tracks): 137 jobs screened",
-            "每日搜岗（3 个方向）：筛查 137 个岗位"
-          ],
-          "ok"
-        ],
-        [
-          "12:47",
-          [
-            "Ops check",
-            "总控巡检"
-          ],
-          "ok"
-        ],
-        [
-          "12:47",
-          [
-            "Event registration receipts",
-            "活动报名回执"
-          ],
-          "ok"
-        ],
-        [
-          "16:36",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
-        ],
-        [
-          "16:36",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "bad"
-        ],
-        [
-          "16:37",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
-        ],
-        [
-          "16:37",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
-        ]
-      ],
-      "issues": [
-        [
-          "warn",
-          [
-            "One event registration was rejected by the event site and was not retried",
-            "一次活动报名被活动网站退回，未再重试"
-          ]
-        ]
-      ]
+      "hist": "wwwwwo-wwwoow-",
+      "tasks": [],
+      "issues": []
     },
     "privacy": {
-      "hist": "oooooooobooooo",
+      "hist": "oooooooboooooo",
       "tasks": [
         [
           "07:19",
