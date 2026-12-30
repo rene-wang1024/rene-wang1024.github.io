@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-29T02:24:15Z",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-30T02:24:11Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 3,
-      "in": 12,
-      "done": 3
+      "toMe": 5,
+      "in": 34,
+      "done": 0
     },
     "career": {
-      "status": "warn",
-      "runs": 9,
-      "issues": 1,
+      "status": "ok",
+      "runs": 3,
+      "issues": 0,
       "toMe": 0,
-      "in": 173,
+      "in": 93,
       "done": 0,
-      "screened": 173
+      "screened": 93
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 1,
+      "in": 2,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "ooo--owoooo--o",
+      "hist": "oo--owoooo--oo",
       "tasks": [
         [
-          "12:47",
+          "12:48",
           [
-            "Daily patrol triage: 12 threads",
-            "日巡检分拣：12 个会话"
+            "Daily patrol triage: 34 threads",
+            "日巡检分拣：34 个会话"
           ],
           "ok"
         ]
@@ -44,99 +44,43 @@
       "issues": []
     },
     "career": {
-      "hist": "wwwo-wwwoow-ow",
+      "hist": "wwo-wwwoow-owo",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (3 tracks): 173 jobs screened",
-            "每日搜岗（3 个方向）：筛查 173 个岗位"
+            "Daily job search (3 tracks): 93 jobs screened",
+            "每日搜岗（3 个方向）：筛查 93 个岗位"
           ],
           "ok"
         ],
         [
-          "12:47",
+          "12:48",
           [
             "Ops check",
             "总控巡检"
           ],
-          "warn"
+          "ok"
         ],
         [
-          "12:47",
+          "12:48",
           [
             "Event registration receipts",
             "活动报名回执"
           ],
           "ok"
-        ],
-        [
-          "13:32",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
-        ],
-        [
-          "13:32",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "off"
-        ],
-        [
-          "13:33",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
-        ],
-        [
-          "13:34",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "off"
-        ],
-        [
-          "13:34",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "off"
-        ],
-        [
-          "13:34",
-          [
-            "Event registration",
-            "活动报名"
-          ],
-          "ok"
         ]
       ],
-      "issues": [
-        [
-          "warn",
-          [
-            "Ops check partly completed; fixed items during the run",
-            "总控巡检部分完成，运行中已修复几项"
-          ]
-        ]
-      ]
+      "issues": []
     },
     "privacy": {
-      "hist": "oooooboooooooo",
+      "hist": "oooobooooooooo",
       "tasks": [
         [
           "07:19",
           [
-            "Daily update: 1 sources checked, 0 added",
-            "每日更新：检查 1 个来源，新增 0 条"
+            "Daily update: 2 sources checked, 0 added",
+            "每日更新：检查 2 个来源，新增 0 条"
           ],
           "ok"
         ]
