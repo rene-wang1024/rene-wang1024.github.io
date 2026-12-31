@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-30T02:24:11Z",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-31T02:24:06Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 5,
-      "in": 34,
+      "toMe": 2,
+      "in": 37,
       "done": 0
     },
     "career": {
-      "status": "ok",
+      "status": "warn",
       "runs": 3,
-      "issues": 0,
+      "issues": 1,
       "toMe": 0,
-      "in": 93,
+      "in": 170,
       "done": 0,
-      "screened": 93
+      "screened": 170
     },
     "privacy": {
       "status": "ok",
@@ -30,13 +30,13 @@
   },
   "run": {
     "inbox": {
-      "hist": "oo--owoooo--oo",
+      "hist": "o--owoooo--ooo",
       "tasks": [
         [
           "12:48",
           [
-            "Daily patrol triage: 34 threads",
-            "日巡检分拣：34 个会话"
+            "Daily patrol triage: 37 threads",
+            "日巡检分拣：37 个会话"
           ],
           "ok"
         ]
@@ -44,15 +44,15 @@
       "issues": []
     },
     "career": {
-      "hist": "wwo-wwwoow-owo",
+      "hist": "wo-wwwoow-owow",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (3 tracks): 93 jobs screened",
-            "每日搜岗（3 个方向）：筛查 93 个岗位"
+            "Daily job search (3 tracks): 170 jobs screened",
+            "每日搜岗（3 个方向）：筛查 170 个岗位"
           ],
-          "ok"
+          "warn"
         ],
         [
           "12:48",
@@ -71,10 +71,18 @@
           "ok"
         ]
       ],
-      "issues": []
+      "issues": [
+        [
+          "warn",
+          [
+            "Search coverage partial: 1 source failed",
+            "搜岗覆盖不全：1 个来源失败"
+          ]
+        ]
+      ]
     },
     "privacy": {
-      "hist": "oooobooooooooo",
+      "hist": "oooboooooooooo",
       "tasks": [
         [
           "07:19",
