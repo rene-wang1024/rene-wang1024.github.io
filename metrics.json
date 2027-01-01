@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-31T02:24:06Z",
+  "date": "2026-12-31",
+  "updatedAt": "2027-01-01T02:24:21Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 2,
-      "in": 37,
+      "toMe": 0,
+      "in": 24,
       "done": 0
     },
     "career": {
       "status": "warn",
       "runs": 3,
-      "issues": 1,
+      "issues": 2,
       "toMe": 0,
-      "in": 170,
+      "in": 156,
       "done": 0,
-      "screened": 170
+      "screened": 156
     },
     "privacy": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
       "toMe": 0,
-      "in": 2,
+      "in": 1,
       "done": 0
     }
   },
   "run": {
     "inbox": {
-      "hist": "o--owoooo--ooo",
+      "hist": "--owoooo--oooo",
       "tasks": [
         [
           "12:48",
           [
-            "Daily patrol triage: 37 threads",
-            "日巡检分拣：37 个会话"
+            "Daily patrol triage: 24 threads",
+            "日巡检分拣：24 个会话"
           ],
           "ok"
         ]
@@ -44,13 +44,13 @@
       "issues": []
     },
     "career": {
-      "hist": "wo-wwwoow-owow",
+      "hist": "o-wwwoow-owoww",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (3 tracks): 170 jobs screened",
-            "每日搜岗（3 个方向）：筛查 170 个岗位"
+            "Daily job search (3 tracks): 156 jobs screened",
+            "每日搜岗（3 个方向）：筛查 156 个岗位"
           ],
           "warn"
         ],
@@ -60,7 +60,7 @@
             "Ops check",
             "总控巡检"
           ],
-          "ok"
+          "warn"
         ],
         [
           "12:48",
@@ -78,17 +78,24 @@
             "Search coverage partial: 1 source failed",
             "搜岗覆盖不全：1 个来源失败"
           ]
+        ],
+        [
+          "warn",
+          [
+            "Ops check partly completed; fixed one item during the run",
+            "总控巡检部分完成，运行中已修复一项"
+          ]
         ]
       ]
     },
     "privacy": {
-      "hist": "oooboooooooooo",
+      "hist": "oobooooooooooo",
       "tasks": [
         [
           "07:19",
           [
-            "Daily update: 2 sources checked, 0 added",
-            "每日更新：检查 2 个来源，新增 0 条"
+            "Daily update: 1 sources checked, 0 added",
+            "每日更新：检查 1 个来源，新增 0 条"
           ],
           "ok"
         ]
