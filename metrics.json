@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "2027-01-01T02:24:21Z",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-02T02:24:03Z",
   "stations": {
     "inbox": {
       "status": "ok",
       "runs": 1,
       "issues": 0,
-      "toMe": 0,
-      "in": 24,
+      "toMe": 1,
+      "in": 25,
       "done": 0
     },
     "career": {
-      "status": "warn",
+      "status": "ok",
       "runs": 3,
-      "issues": 2,
+      "issues": 0,
       "toMe": 0,
-      "in": 156,
+      "in": 84,
       "done": 0,
-      "screened": 156
+      "screened": 84
     },
     "privacy": {
       "status": "ok",
@@ -30,13 +30,13 @@
   },
   "run": {
     "inbox": {
-      "hist": "--owoooo--oooo",
+      "hist": "-owoooo--ooooo",
       "tasks": [
         [
           "12:48",
           [
-            "Daily patrol triage: 24 threads",
-            "日巡检分拣：24 个会话"
+            "Daily patrol triage: 25 threads",
+            "日巡检分拣：25 个会话"
           ],
           "ok"
         ]
@@ -44,15 +44,15 @@
       "issues": []
     },
     "career": {
-      "hist": "o-wwwoow-owoww",
+      "hist": "-wwwoow-owowwo",
       "tasks": [
         [
           "06:42",
           [
-            "Daily job search (3 tracks): 156 jobs screened",
-            "每日搜岗（3 个方向）：筛查 156 个岗位"
+            "Daily job search (3 tracks): 84 jobs screened",
+            "每日搜岗（3 个方向）：筛查 84 个岗位"
           ],
-          "warn"
+          "ok"
         ],
         [
           "12:48",
@@ -60,7 +60,7 @@
             "Ops check",
             "总控巡检"
           ],
-          "warn"
+          "ok"
         ],
         [
           "12:48",
@@ -71,25 +71,10 @@
           "ok"
         ]
       ],
-      "issues": [
-        [
-          "warn",
-          [
-            "Search coverage partial: 1 source failed",
-            "搜岗覆盖不全：1 个来源失败"
-          ]
-        ],
-        [
-          "warn",
-          [
-            "Ops check partly completed; fixed one item during the run",
-            "总控巡检部分完成，运行中已修复一项"
-          ]
-        ]
-      ]
+      "issues": []
     },
     "privacy": {
-      "hist": "oobooooooooooo",
+      "hist": "oboooooooooooo",
       "tasks": [
         [
           "07:19",
